@@ -32,5 +32,6 @@ Route::prefix('posts')
         Route::put('/{id}', 'edit');
         Route::get('/status-counts','statusCounts');
         Route::get('/title-counts','titleCounts');
+        Route::get('/statistics', 'statistics');
     
 });
